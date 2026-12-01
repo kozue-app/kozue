@@ -7,7 +7,4 @@ contact_links:
     about: Suggestions, questions and feedback go to Discussions · Sugerencias, preguntas y comentarios, en Discussions
   - name: Beta guide · Guía para probar Kozue
     url: https://kozue.app/en/beta.html
-    about: What to try and how to report · Qué probar y cómo contarlo
-  - name: Email · Correo
-    url: mailto:hello@kozue.app
-    about: No GitHub account? Write to hello@kozue.app · ¿Sin cuenta de GitHub? Escribe a hello@kozue.app
+    about: What to try and how to report. No GitHub account? Write to hello@kozue.app · Qué probar y cómo contarlo. ¿Sin cuenta de GitHub? Escribe a hello@kozue.app

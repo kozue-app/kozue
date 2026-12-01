@@ -1,6 +1,6 @@
 # Kozue Privacy Policy
 
-Last updated: November 22, 2026
+Last updated: December 1, 2026
 
 [Español](PRIVACY.es.md)
 
@@ -36,8 +36,12 @@ Kozue only connects to what you choose to use:
 - **Your feed service** (Miniflux, Feedbin, Inoreader, Nextcloud News or another), with your credentials, to read and mark your articles. If you use Kozue's sync, your tags, saved links, filters and channels are stored on that same service. That service handles your data under its own policy.
 - **The websites and feeds you subscribe to**: without a server, Kozue downloads feeds and site icons directly. When you ask for an article's full text, it downloads the article's page.
 - **What articles contain**: images, audio, video and embedded content (for example, YouTube videos, which Kozue loads from `youtube-nocookie.com`) load from their servers when you open the article.
-- **YouTube and Twitch**, if you add channels to Live or a YouTube address: Kozue checks their sites to see what is live and to find a channel's feed.
+- **YouTube**, if you add channels to Live or a YouTube address: Kozue checks its site to see what is live and to find a channel's feed.
+- **Twitch**, only when you open a Twitch channel: Kozue loads its page, like a browser.
+- **Nostr relays**, if you follow a Nostr author without a server: Kozue asks public relays (such as `relay.damus.io`, `nos.lol`, `relay.primal.net` and `nostr.mom`), the ones the author announces and the ones that keep that list (such as `purplepag.es`) for their articles and profile. They receive the public key of the author you follow.
 - **Radio stations and podcasts** you listen to.
+- **Radio Browser** (`radio-browser.info`, an open directory of radio stations), only if you add a station by its website address and the stream isn't on the page: Kozue sends it the station's name to look up its stream.
+- **GitHub** (`api.github.com` and `github.com`), to check for updates, if “Check for updates” is on (Settings → Data; on by default): when Kozue opens and every 6 hours it asks for the latest version, and the installer downloads it from there. Nothing of yours is sent, only the Kozue version. The Microsoft Store version doesn't do this: the Store updates it.
 - **Optional services you set up yourself** (Live and Nostr): Kozue requests what you need through the address you enter.
 
 In all these connections, the receiving server sees your IP address and the usual data of a web request, as with any browser. Kozue adds no identifiers of its own.
@@ -48,7 +52,7 @@ Kozue never sends errors on its own. In Settings → Diagnostics you can view, c
 
 ## Downloads and updates
 
-If you download Kozue from the Microsoft Store, winget or GitHub, Microsoft or GitHub handle the data of that download under their own policies. Kozue does not receive that data.
+If you download Kozue from the Microsoft Store, winget or GitHub, or Kozue updates itself from GitHub, Microsoft or GitHub handle the data of that download under their own policies. Kozue does not receive that data.
 
 ## This website (kozue.app)
 

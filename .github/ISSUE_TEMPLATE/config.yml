@@ -1,0 +1,13 @@
+# Sin plantilla también se puede (los informes que prepara Kozue, «Enviar a GitHub…», abren un issue en blanco ya
+# rellenado: con blank_issues_enabled: false, GitHub los mandaría al selector de plantillas).
+blank_issues_enabled: true
+contact_links:
+  - name: Ideas and questions · Ideas y preguntas
+    url: https://github.com/kozue-app/kozue/discussions
+    about: Suggestions, questions and feedback go to Discussions · Sugerencias, preguntas y comentarios, en Discussions
+  - name: Beta guide · Guía para probar Kozue
+    url: https://kozue.app/en/beta.html
+    about: What to try and how to report · Qué probar y cómo contarlo
+  - name: Email · Correo
+    url: mailto:hello@kozue.app
+    about: No GitHub account? Write to hello@kozue.app · ¿Sin cuenta de GitHub? Escribe a hello@kozue.app

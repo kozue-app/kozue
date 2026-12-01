@@ -1,0 +1,67 @@
+name: Bug report · Informe de error
+description: Something in Kozue doesn't work as it should · Algo de Kozue no funciona como debería
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! You can write in English or Spanish. · ¡Gracias! Puedes escribir en inglés o en español.
+
+        **Tip:** if Kozue logged an error, Settings → Diagnostics → Errors → "Send to GitHub…" fills in this report for you, without your addresses or passwords. · Si Kozue apuntó un error, Ajustes → Diagnóstico → Errores → «Enviar a GitHub…» rellena el informe por ti, sin tus direcciones ni contraseñas.
+
+        Please don't paste passwords, API keys or private server addresses. · No pegues contraseñas, claves API ni direcciones de tus servidores.
+  - type: input
+    id: version
+    attributes:
+      label: Kozue version · Versión de Kozue
+      description: In the title of Settings · En el título de Ajustes
+      placeholder: "0.40.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: Installed from · Instalado desde
+      options:
+        - Microsoft Store
+        - GitHub installer (Kozue-Setup) · Instalador de GitHub
+        - GitHub portable · Portable de GitHub
+        - winget
+    validations:
+      required: true
+  - type: dropdown
+    id: service
+    attributes:
+      label: Account · Cuenta
+      options:
+        - On this PC (no server) · En este PC (sin servidor)
+        - Miniflux
+        - FreshRSS / Google Reader API
+        - Inoreader
+        - Feedbin
+        - Nextcloud News
+        - Fever
+        - NewsBlur
+        - Tiny Tiny RSS
+        - Other · Otra
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? · ¿Qué pasó?
+      description: And what did you expect instead? · ¿Y qué esperabas?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce · Cómo repetirlo
+      placeholder: |
+        1. …
+        2. …
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version · Versión de Windows
+      placeholder: "Windows 11 24H2"

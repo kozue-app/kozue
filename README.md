@@ -6,7 +6,7 @@ Lector de feeds (RSS, Atom, JSON Feed) para Windows · [kozue.app](https://kozue
 
 ## Descargar
 
-En la [Microsoft Store](https://apps.microsoft.com/detail/9N1N12TKRVL7) (gratis, firmada y con actualizaciones automáticas) o desde la terminal: `winget install 9N1N12TKRVL7 --source msstore`.
+En la [Microsoft Store](https://apps.microsoft.com/detail/9N1N12TKRVL7?cid=kozue-github) (gratis, firmada y con actualizaciones automáticas) o desde la terminal: `winget install 9N1N12TKRVL7 --source msstore`.
 
 O en [Releases](https://github.com/kozue-app/kozue/releases), la última versión:
 
